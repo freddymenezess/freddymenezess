@@ -33,7 +33,7 @@ My focus is on building experiences that are smooth from the database all the wa
 ### Frontend
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwindcss" alt="Frontend" />
+    <img src="https://skillicons.dev/icons?i=react,redux,tailwindcss" alt="Frontend" />
   </a>
 </p>
 
