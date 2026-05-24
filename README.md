@@ -1,9 +1,10 @@
 # Hi there! 👋
 
-I'm a Frontend Developer who loves turning ideas into clean, modern interfaces.
-My focus is on building web experiences that are as smooth to use as they are to look at.
+I'm a Fullstack Developer who loves turning ideas into complete, production-ready web applications.
+My focus is on building experiences that are smooth from the database all the way to the interface.
 
-- ⚛️ Crafting UIs with **React** & **TypeScript**
+- ⚛️ Building UIs with **React** & **TypeScript**
+- 🔧 Crafting backends with **Node.js**, **Express** & **PostgreSQL**
 - 🎨 Styling with **Tailwind CSS** — pixel-perfect and responsive
 - 🚀 Always chasing clean code, good UX, and fast performance
 - 💼 Open to new opportunities — let's build something great together!
@@ -25,27 +26,27 @@ My focus is on building web experiences that are as smooth to use as they are to
 ### Languages
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,typescript,py" alt="Programming Languages" />
+    <img src="https://skillicons.dev/icons?i=js,typescript" alt="Programming Languages" />
   </a>
 </p>
 
-### Frameworks and Libraries
+### Frontend
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux" alt="Web Development" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwindcss" alt="Frontend" />
   </a>
+</p>
+
+### Backend
+<p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="Web Development" />
-  </a>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=tailwind" alt="Web Development" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgresql,mysql" alt="Backend" />
   </a>
 </p>
 
 ### Developer Tools
-
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,github,windows" alt="Developer Tools" />
+    <img src="https://skillicons.dev/icons?i=postman,vscode,git,github,figma,windows" alt="Developer Tools" />
   </a>
 </p>
