@@ -1,52 +1,19 @@
-# Hi there! 👋
+# Freddy Menezes · Fullstack Developer
 
-I'm a Fullstack Developer who loves turning ideas into complete, production-ready web applications.
-My focus is on building experiences that are smooth from the database all the way to the interface.
+Building end-to-end web applications with **TypeScript, Next.js, and Node.js**, focused on clean architecture, relational data modeling, and server-side security.
 
-- ⚛️ Building UIs with **React** & **TypeScript**
-- 🔧 Crafting backends with **Node.js**, **Express** & **PostgreSQL**
-- 🎨 Styling with **Tailwind CSS** — pixel-perfect and responsive
-- 🚀 Always chasing clean code, good UX, and fast performance
-- 💼 Open to new opportunities — let's build something great together!
+## Featured Project (Active Development)
 
-<br>
+* **[Farol](https://github.com/freddymenezess/farol)** — Community and relocation support platform connecting students and workers with verified hosts.
+  * **Technical highlights:** Supabase Auth synced with Prisma via PostgreSQL triggers, custom Row-Level Security (RLS) policies, end-to-end Zod validation, and sensitive document handling using HMAC-SHA256 hashing and private storage buckets.
+
+## Tech Stack
+
+* **Core:** TypeScript, React, Next.js (App Router), Node.js (Express).
+* **Data & Security:** PostgreSQL, Prisma ORM, Supabase (Auth, Realtime, Storage), RLS, Zod.
+* **UI & State:** Tailwind CSS, shadcn/ui, Zustand.
+
+---
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/freddymenezess/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:freddymenezess.dev@gmail.com)
-
-## GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=freddymenezess&theme=midnight-purple&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=freddymenezess&layout=compact&theme=midnight-purple&show_icons=true" />
-</div>
-
-## 💻 Tech Stack
-
-### Languages
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,typescript" alt="Programming Languages" />
-  </a>
-</p>
-
-### Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux,tailwindcss" alt="Frontend" />
-  </a>
-</p>
-
-### Backend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgresql,mysql" alt="Backend" />
-  </a>
-</p>
-
-### Developer Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postman,vscode,git,github,figma,windows" alt="Developer Tools" />
-  </a>
-</p>
